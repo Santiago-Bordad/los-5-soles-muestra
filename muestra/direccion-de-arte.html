@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="es-UY" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#171311">
+<title>Los 5 Soles · Dirección de arte (hoja de muestra)</title>
+<link rel="preload" href="../site/fonts/big-shoulders-display-800-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../site/fonts/figtree-400-700.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.className=document.documentElement.className.replace('no-js','js');
+/* Al recargar, siempre arranca arriba: el navegador no restaura el scroll a mitad de la intro */
+try{if('scrollRestoration' in history)history.scrollRestoration='manual';if(!location.hash)scrollTo(0,0);}catch(e){}</script>
+<style>
+@font-face{font-family:"Big Shoulders Display";src:url(../site/fonts/big-shoulders-display-800-900.woff2) format("woff2");font-weight:800 900;font-display:swap}
+@font-face{font-family:"Figtree";src:url(../site/fonts/figtree-400-700.woff2) format("woff2");font-weight:400 700;font-display:swap}
+
+/* ===== Tokens ===== */
+:root{
+  --brasa:#C21517; --brasa-press:#9E1013;
+  --carbon:#171311; --madera:#2A211B; --madera-2:#3A2E26;
+  --masa:#F3E8D6; --masa-2:#E6D6BA;
+  --sol:#F2A93B; --sol-claro:#FFCE7A;
+  --muted-dark:#BCAE9C; --muted-light:#6B5A49;
+  --cta:var(--brasa); --cta-ink:#FFF8EE;
+  --font-display:"Big Shoulders Display","Barlow Condensed","Arial Narrow",Impact,sans-serif;
+  --font-body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --r-xl:28px; --r-lg:20px; --r-md:12px; --r-sm:6px;
+  --ease:cubic-bezier(.22,1,.36,1); --ease-io:cubic-bezier(.76,0,.24,1); --ease-pop:cubic-bezier(.34,1.4,.64,1);
+  --dur:.9s; --dist:36px; --t-hover:.35s;
+  --gutter:clamp(20px,5vw,72px); --maxw:1240px; --section-y:clamp(52px,9vw,130px);
+  --barra-h:76px;
+  --grano:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 .92  0 0 0 0 .8  0 0 0 .13 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  --listones:repeating-linear-gradient(90deg,rgba(255,232,200,.032) 0 1px,transparent 1px 54px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:hidden;scrollbar-gutter:stable}
+html.entrando{overflow:hidden}
+body{margin:0;overflow-x:clip;background:var(--carbon);color:var(--masa);font-family:var(--font-body);font-size:1.0625rem;line-height:1.55;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,p,figure,ul{margin:0}
+ul{padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Lenis */
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-stopped{overflow:clip}
+
+/* ===== Piezas de marca ===== */
+.cinta{display:inline-block;padding:.38em 1.5em .38em 1.2em;font:800 .95rem/1 var(--font-display);letter-spacing:.09em;text-transform:uppercase;clip-path:polygon(0 0,100% 0,95% 50%,100% 100%,0 100%,5% 50%);rotate:-3deg}
+.cinta--masa{background:var(--masa);color:var(--carbon)}
+.cinta--brasa{background:var(--brasa);color:var(--cta-ink)}
+.cinta--carbon{background:#2B2B2B;color:#fff}
+.ceja{font:800 .95rem/1 var(--font-display);letter-spacing:.14em;text-transform:uppercase;color:var(--brasa)}
+.dark .ceja{color:var(--sol-claro)}
+.btn{position:relative;display:inline-flex;align-items:center;gap:.6em;min-height:56px;padding:.9em 1.5em;border-radius:999px;background:var(--cta);color:var(--cta-ink);font:700 1.0625rem/1 var(--font-body);text-decoration:none;border:0;cursor:pointer;transition:background var(--t-hover) var(--ease),box-shadow var(--t-hover) var(--ease),scale .2s var(--ease);box-shadow:0 14px 28px -14px rgba(194,21,23,.9)}
+.btn svg{width:1.25em;height:1.25em;flex:none;transform-origin:50% 100%}
+.btn:hover{background:var(--brasa-press);box-shadow:0 18px 30px -12px rgba(194,21,23,.95)}
+.btn:hover svg{animation:llamear .7s ease-in-out}
+.btn:active{scale:.97}
+.btn--suave{--tinta-hover:var(--carbon);background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor;min-height:44px;padding:.65em 1.2em;font-size:.95rem}
+.claro .btn--suave{--tinta-hover:var(--masa)}
+.btn--suave span{transition:color var(--t-hover) var(--ease)}
+.btn--suave:hover{background:currentColor;box-shadow:inset 0 0 0 2px currentColor}
+.btn--suave:hover span{color:var(--tinta-hover)}
+.btn--suave:focus-visible span{color:inherit}
+.pendiente{display:inline;padding:.05em .4em;border-radius:3px;background:#FFE45C;color:#171311;font-weight:700;font-size:.85em;line-height:1.5;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.enlace{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.28em;text-decoration-color:var(--sol)}
+@keyframes llamear{0%,100%{transform:scaleY(1) skewX(0)}30%{transform:scaleY(1.1) skewX(-3deg)}60%{transform:scaleY(.95) skewX(2deg)}}
+
+/* ===== Barra ===== */
+.barra{position:fixed;inset:0 0 auto 0;z-index:30;height:var(--barra-h);display:flex;align-items:flex-start;justify-content:space-between;padding:10px var(--gutter) 0;pointer-events:none}
+.barra>*{pointer-events:auto}
+.insignia{display:grid;place-items:center;width:72px;height:72px;border-radius:50%;background:var(--masa);box-shadow:0 10px 24px -10px rgba(0,0,0,.8),0 0 0 3px var(--carbon),0 0 0 5px var(--sol);overflow:hidden}
+.insignia img{width:84%;height:auto;mix-blend-mode:multiply}
+.barra__link{margin-top:14px;display:inline-flex;align-items:center;min-height:44px;padding:0 1.1em;border-radius:999px;background:rgba(23,19,17,.72);font:800 1rem/1 var(--font-display);letter-spacing:.12em;text-transform:uppercase;text-decoration:none}
+.js .barra{visibility:hidden}
+.js.listo .barra{visibility:visible}
+
+/* ===== Portada ===== */
+.portada{--D:min(58vw,282px);position:relative;min-height:100svh;padding:calc(var(--barra-h) + 10px) var(--gutter) 28px;background:var(--grano),var(--listones),var(--carbon);color:var(--masa)}
+.portada__in{position:relative;max-width:var(--maxw);margin:0 auto;display:grid;gap:8px;grid-template-areas:"texto" "visual" "acciones"}
+.portada__texto{grid-area:texto}
+.portada__visual{grid-area:visual;position:relative;display:grid;place-items:center;height:calc(var(--D)*1.3);margin-top:12px}
+.portada__acciones{grid-area:acciones;display:grid;gap:14px;justify-items:start;margin-top:2px}
+.cintas{display:flex;align-items:center;gap:12px;margin-bottom:10px;flex-wrap:wrap}
+.ciudad{font:700 .85rem/1 var(--font-body);letter-spacing:.14em;text-transform:uppercase;color:var(--muted-dark)}
+.titulo-grande{font-family:var(--font-display);font-weight:900;font-size:clamp(84px,23.5vw,136px);line-height:.86;text-transform:uppercase;letter-spacing:-.005em}
+.portada__texto .bajada{margin-top:14px}
+.linea{display:block;overflow:hidden;padding:.15em .12em .15em 0;margin:-.15em -.12em -.15em 0}
+.linea__in{display:block}
+.linea--rojo .linea__in{color:var(--brasa)}
+.bajada{max-width:34ch;color:var(--muted-dark);font-size:1.0625rem}
+.acciones{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px}
+.js .linea__in{transform:translateY(130%)}
+.js [data-pieza]{visibility:hidden}
+.js .ticket-wrap{visibility:hidden}
+.js:not(.listo) .linea__in{animation:rescateLinea 0s 6s forwards}
+.js:not(.listo) [data-pieza],.js:not(.listo) .ticket-wrap{animation:rescateVis 0s 6s forwards}
+@keyframes rescateLinea{to{transform:none}}
+@keyframes rescateVis{to{visibility:visible}}
+
+/* disco: el sol de la portada */
+.disco{position:relative;z-index:41;width:var(--D);aspect-ratio:1}
+.disco__brillo{position:absolute;inset:-26%;border-radius:50%;background:radial-gradient(closest-side,rgba(242,169,59,.34),rgba(242,169,59,0) 70%);animation:respira 6s ease-in-out infinite}
+.disco__llama{position:absolute;left:-30%;top:-22%;width:40%;overflow:visible;transform-origin:50% 100%;animation:llamea 3.6s ease-in-out infinite;will-change:transform}
+.llama__trazo{fill:none;stroke:var(--brasa);stroke-width:2.4;stroke-linejoin:round}
+.llama__rell{fill:var(--brasa)}
+.llama__int{fill:var(--sol)}
+.disco__base{position:absolute;inset:0;border-radius:50%;background:var(--sol)}
+.disco__foto{position:absolute;inset:0;border-radius:50%;overflow:hidden;box-shadow:0 0 0 6px var(--carbon),0 0 0 8px var(--sol),0 34px 60px -20px rgba(0,0,0,.9)}
+.disco__foto img{width:100%;height:100%;object-fit:cover;filter:saturate(1.1) contrast(1.05)}
+.sello{position:absolute;inset:-19%;color:var(--masa);will-change:transform}
+.sello svg{width:100%;height:100%;animation:gira 34s linear infinite}
+.sello text{font:800 4.6px var(--font-display);text-transform:uppercase;fill:currentColor}
+.cinco{position:absolute;inset:0;pointer-events:none}
+.cinco i{position:absolute;left:50%;top:50%;width:calc(var(--D)*.075);height:calc(var(--D)*.075);margin:calc(var(--D)*-.0375) 0 0 calc(var(--D)*-.0375);border-radius:50%;background:var(--sol-claro);box-shadow:0 0 18px 5px rgba(242,169,59,.6)}
+.js .disco__foto{clip-path:circle(0% at 50% 50%)}
+.js .disco__base,.js .cinco i{transform:scale(0)}
+.js .sello,.js .disco__llama .llama__rell,.js .disco__llama .llama__int{opacity:0}
+.js:not(.listo) .disco__foto{animation:rescateFoto 0s 6s forwards}
+.js:not(.listo) .disco__base,.js:not(.listo) .cinco i{animation:rescateEsc 0s 6s forwards}
+.js:not(.listo) .sello,.js:not(.listo) .disco__llama .llama__rell,.js:not(.listo) .disco__llama .llama__int{animation:rescateOp 0s 6s forwards}
+@keyframes rescateFoto{to{clip-path:circle(72% at 50% 50%)}}
+@keyframes rescateEsc{to{transform:scale(0)}}
+@keyframes rescateOp{to{opacity:1}}
+@keyframes gira{to{transform:rotate(360deg)}}
+@keyframes respira{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes llamea{0%,100%{transform:scaleY(1) skewX(0)}28%{transform:scaleY(1.05) skewX(-1.6deg)}62%{transform:scaleY(.97) skewX(1.2deg)}}
+
+/* tickets de fotos con profundidad */
+.ticket-wrap{position:absolute;z-index:42}
+.ticket-wrap--a{left:0;bottom:3%;width:calc(var(--D)*.54)}
+.ticket-wrap--b{right:7%;top:0;width:calc(var(--D)*.3)}
+.ticket{background:var(--masa);color:var(--carbon);padding:5px 5px 0;border-radius:var(--r-sm);box-shadow:0 22px 34px -16px rgba(0,0,0,.85)}
+.ticket img{width:100%;aspect-ratio:var(--ar,1.5);object-fit:cover;border-radius:2px}
+.ticket figcaption{padding:6px 3px 7px;font:800 .72rem/1.1 var(--font-display);letter-spacing:.1em;text-transform:uppercase}
+.ticket--a{rotate:-5deg;--ar:1.9}
+.ticket--b{rotate:6deg;--ar:.8}
+
+/* camino de brasas hasta el botón */
+.camino{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.camino path{fill:none;stroke:var(--brasa);stroke-width:3;stroke-linecap:round;stroke-dasharray:1 9}
+.camino path.cam-solido{stroke-dasharray:none}
+[data-camino-hasta]{position:relative;z-index:1}
+
+/* brasas que suben */
+.brasas{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.brasas i{position:absolute;bottom:-12px;left:var(--x);width:var(--s);height:var(--s);border-radius:50%;background:var(--sol);box-shadow:0 0 8px 2px rgba(242,169,59,.55);opacity:0;animation:sube var(--d) linear var(--w) infinite}
+.brasas i:nth-child(3n){background:var(--brasa);box-shadow:0 0 8px 2px rgba(194,21,23,.6)}
+.fuera .brasas i,.fuera.brasas i{animation-play-state:paused}
+@keyframes sube{0%{transform:translate3d(0,0,0);opacity:0}12%{opacity:.9}70%{opacity:.5}100%{transform:translate3d(var(--dx),-72svh,0);opacity:0}}
+
+/* alba: la noche que se recoge dentro del sol */
+.alba{display:none;position:fixed;inset:0;z-index:40;background:var(--carbon);touch-action:none}
+.js .alba{display:block}
+.alba__saltar{position:fixed;left:50%;bottom:max(22px,env(safe-area-inset-bottom));translate:-50% 0;z-index:43;min-width:44px;min-height:44px;padding:0 1.2em;border-radius:999px;border:1px solid rgba(243,232,214,.35);background:transparent;color:var(--muted-dark);font:600 .9rem var(--font-body);cursor:pointer}
+.alba__saltar[hidden]{display:none}
+.js:not(.listo) .alba{animation:rescateAlba 0s 6s forwards}
+@keyframes rescateAlba{to{visibility:hidden}}
+
+/* ===== Secciones de la muestra ===== */
+.seccion{padding:var(--section-y) var(--gutter)}
+.seccion__in{max-width:var(--maxw);margin:0 auto}
+.claro{background:var(--masa);color:var(--carbon)}
+.dark{background:var(--grano),var(--listones),var(--carbon);color:var(--masa)}
+.madera{background:var(--grano),var(--madera);color:var(--masa)}
+.h2{font-family:var(--font-display);font-weight:900;font-size:clamp(52px,13.5vw,120px);line-height:1.02;text-transform:uppercase;margin:10px 0 14px}
+.h2 .acento{color:var(--brasa)}
+.dark .h2 .acento,.madera .h2 .acento{color:var(--sol)}
+.linea-mask,.palabra-mask{padding:.15em .12em .15em 0;margin:-.15em -.12em -.15em 0}
+.lede{max-width:44ch;color:var(--muted-light)}
+.dark .lede,.madera .lede{color:var(--muted-dark)}
+.aviso-hoja{position:fixed;z-index:35;right:10px;bottom:8px;padding:.3em .8em;border-radius:999px;background:rgba(23,19,17,.82);color:var(--muted-dark);font:600 .72rem/1.2 var(--font-body)}
+
+/* reseñas */
+.nota-google{display:flex;align-items:center;flex-wrap:wrap;gap:6px 20px;margin:16px 0 28px}
+.nota{font:900 clamp(72px,16vw,120px)/.8 var(--font-display);color:var(--sol)}
+.nota-google__txt{display:grid;gap:4px}
+.estrellas{color:var(--sol);font-size:1.35rem;letter-spacing:.1em;line-height:1}
+.nota-google small{color:var(--muted-dark);font-size:.92rem}
+.resenas{display:grid;gap:16px}
+.resena{display:flex;flex-direction:column;gap:14px;padding:24px 22px 20px;border-radius:var(--r-lg);background:var(--madera-2);box-shadow:inset 0 0 0 1px rgba(255,232,200,.1)}
+.resena .estrellas{font-size:1.05rem}
+.resena blockquote{margin:0;font-size:1.06rem;line-height:1.5;color:var(--masa)}
+.resena figcaption{margin-top:auto;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px}
+.resena cite{font:800 1.1rem/1 var(--font-display);letter-spacing:.08em;text-transform:uppercase;font-style:normal;color:var(--sol-claro)}
+.resena figcaption span{font-size:.82rem;color:var(--muted-dark)}
+.nota-pie{margin-top:22px;max-width:60ch;font-size:.85rem;color:var(--muted-dark)}
+
+/* letras */
+.espec{font-family:var(--font-display);font-weight:900;text-transform:uppercase;line-height:.92;font-size:clamp(84px,27vw,230px);letter-spacing:-.005em}
+.espec span{display:block}
+.espec span:nth-child(2){color:var(--brasa)}
+.parrafo{max-width:46ch;margin-top:22px;color:var(--muted-dark)}
+
+/* datos útiles (con los dibujos propios como íconos) */
+.elementos{display:grid;gap:14px;margin-top:26px}
+.pieza{display:grid;grid-template-columns:96px 1fr;gap:4px 18px;align-items:center;padding:18px;border-radius:var(--r-lg);background:var(--masa-2);box-shadow:inset 0 0 0 1.5px rgba(23,19,17,.12)}
+.pieza__dib{grid-row:span 3;display:grid;place-items:center;width:96px;height:96px;border-radius:50%;background:var(--carbon);overflow:hidden}
+.pieza h3{font:900 1.5rem/1 var(--font-display);letter-spacing:.04em;text-transform:uppercase}
+.pieza p{color:var(--muted-light);font-size:1rem;line-height:1.4}
+.pieza .enlace{justify-self:start;color:var(--carbon)}
+.dib-llama{width:44px;overflow:visible;transform-origin:50% 100%}
+.dib-sol{width:70px;overflow:visible}
+.dib-cinta{display:grid;place-items:center}
+.dib-cinta .cinta{font-size:.62rem}
+.dib-brasas{position:relative;width:96px;height:96px;overflow:hidden}
+.dib-brasas i{position:absolute;bottom:10px;left:var(--x);width:var(--s);height:var(--s);border-radius:50%;background:var(--sol);box-shadow:0 0 8px 2px rgba(242,169,59,.6);opacity:.9}
+.dib-brasas i:nth-child(3n){background:var(--brasa)}
+.dib-brasas i{scale:1.7}
+.dib-brasas i:nth-child(2n){bottom:22px}
+.dib-brasas i:nth-child(4n){bottom:36px}
+
+/* al bajar */
+.bajar{display:grid;gap:34px}
+.abre{position:relative;aspect-ratio:4/3;border-radius:var(--r-xl);overflow:hidden;background:var(--madera)}
+.abre img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover}
+.abre-wrap{position:relative}
+.abre__ticket{position:absolute;z-index:2;right:-4px;bottom:-26px;width:34%}
+.abre__ticket img{position:static;height:auto;border-radius:2px}
+.abre__tag{margin-top:18px}
+.lista-etiquetas{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+
+/* viaje parrilla → pizzería */
+.viaje{position:relative;height:170svh;background:var(--carbon)}
+.viaje__pega{position:sticky;top:0;height:100svh;overflow:clip}
+.mundo{position:absolute;inset:0;display:grid;grid-template-rows:auto auto;align-content:center;justify-items:center;gap:20px;padding:calc(var(--barra-h) - 10px) var(--gutter) 40px;text-align:center}
+.mundo--brasa{background:var(--grano),var(--listones),var(--carbon);color:var(--masa)}
+.mundo--masa{background:var(--masa);color:var(--carbon)}
+.mundo__disco{position:relative;width:min(58vw,300px);aspect-ratio:1}
+.mundo__foto{position:relative;width:100%;height:100%;border-radius:50%;overflow:hidden;box-shadow:0 0 0 6px var(--sol),0 30px 50px -20px rgba(0,0,0,.6)}
+.mundo--masa .mundo__foto{box-shadow:0 0 0 6px var(--brasa),0 30px 50px -22px rgba(23,19,17,.55)}
+.mundo__foto img{width:100%;height:100%;object-fit:cover}
+.corona{position:absolute;left:50%;top:50%;width:147%;max-width:none;translate:-50% -50%;pointer-events:none;overflow:visible}
+.js .corona{opacity:0}
+.mundo__txt h3{font:900 clamp(64px,19vw,150px)/.9 var(--font-display);letter-spacing:-.005em;text-transform:uppercase}
+.mundo--masa h3{color:var(--brasa)}
+.mundo__txt p{max-width:30ch;margin:12px auto 0;color:var(--muted-dark)}
+.mundo--masa .mundo__txt p{color:var(--muted-light)}
+.js .mundo--masa{clip-path:circle(0% at 50% 40%)}
+.js:not(.listo) .mundo--masa{animation:rescateMundo 0s 6s forwards}
+@keyframes rescateMundo{to{clip-path:circle(140% at 50% 40%)}}
+
+/* botón y tarjeta */
+.demo-boton{display:grid;gap:18px;justify-items:start;margin:22px 0 38px}
+.demo-boton small{color:var(--muted-light)}
+.cartas{display:grid;gap:34px;align-items:start}
+.comanda{position:relative;width:100%;max-width:520px;padding:22px 22px 18px;background:var(--masa-2);color:var(--carbon);border-radius:4px;box-shadow:0 26px 40px -20px rgba(23,19,17,.55);--notch:var(--masa)}
+.comanda::before,.comanda::after{content:"";position:absolute;top:58px;width:20px;height:20px;border-radius:50%;background:var(--notch)}
+.comanda::before{left:-10px}.comanda::after{right:-10px}
+.comanda header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-bottom:26px;border-bottom:2px dashed rgba(23,19,17,.35)}
+.comanda h3{font:900 2rem/1 var(--font-display);letter-spacing:.03em;text-transform:uppercase}
+.comanda h4{padding:16px 0 2px;font:800 .9rem/1 var(--font-display);letter-spacing:.14em;text-transform:uppercase;color:var(--muted-light)}
+.comanda li{display:flex;align-items:baseline;gap:8px;padding:9px 0;font-weight:600}
+.comanda li::after{content:"";order:2;flex:1;border-bottom:2px dotted rgba(23,19,17,.35);transform:translateY(-4px)}
+.comanda li b{order:3;font:900 1.35rem/1 var(--font-display);letter-spacing:.03em;color:var(--brasa)}
+.comanda footer{padding-top:10px;border-top:2px dashed rgba(23,19,17,.35);font-size:.8rem;color:var(--muted-light)}
+.js [data-reveal="imprime"]{clip-path:inset(0 0 100% 0)}
+
+/* reveals */
+.js [data-reveal]{opacity:0;transform:translate3d(0,var(--dist),0)}
+.js [data-reveal="izq"]{transform:translate3d(calc(var(--dist)*-1.8),0,0)}
+.js [data-reveal="der"]{transform:translate3d(calc(var(--dist)*1.8),0,0)}
+.js [data-reveal="zoom"]{transform:scale(.9)}
+.js [data-reveal="imprime"]{opacity:1;transform:none}
+.js:not(.listo) [data-reveal]{animation:rescateRev 0s 6s forwards}
+@keyframes rescateRev{to{opacity:1;transform:none;clip-path:none}}
+
+/* pie de página */
+.pie{padding:clamp(44px,7vw,80px) var(--gutter) 28px;background:var(--grano),var(--listones),var(--carbon);color:var(--muted-dark);font-size:1rem}
+.pie__in{max-width:var(--maxw);margin:0 auto;display:grid;gap:34px}
+.pie__marca{display:grid;gap:16px;justify-items:start}
+.pie__marca .insignia{width:88px;height:88px}
+.pie__nom{font:900 clamp(40px,9vw,56px)/.9 var(--font-display);letter-spacing:.01em;text-transform:uppercase;color:var(--masa)}
+.pie__nom span{display:block;margin-top:6px;font:700 .85rem/1 var(--font-body);letter-spacing:.16em;color:var(--sol-claro)}
+.pie h3{margin-bottom:8px;font:800 .95rem/1 var(--font-display);letter-spacing:.16em;text-transform:uppercase;color:var(--sol-claro)}
+.pie p{color:var(--masa)}
+.pie a:not(.btn):not(.insignia){display:inline-flex;align-items:center;min-height:44px;color:var(--masa);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.25em;text-decoration-color:var(--sol)}
+.pie a:not(.btn):not(.insignia):hover{color:var(--sol-claro)}
+.pie__base{max-width:var(--maxw);margin:clamp(30px,5vw,56px) auto 0;padding-top:18px;border-top:1px solid rgba(243,232,214,.18);display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;font-size:.88rem}
+.pie__base b{color:var(--masa)}
+
+/* escritorio */
+@media (min-width:900px){
+  :root{--barra-h:92px}
+  .insignia{width:84px;height:84px}
+  .portada{--D:min(37vw,520px);padding-bottom:56px}
+  .portada__in{grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);grid-template-areas:"texto visual" "acciones visual";align-items:center;column-gap:2vw}
+  .portada__visual{height:auto;margin:0;aspect-ratio:1/1.02}
+  .ticket-wrap--a{left:-2%;bottom:6%;width:calc(var(--D)*.46)}
+  .ticket-wrap--b{right:-1%;top:3%;width:calc(var(--D)*.25)}
+  .titulo-grande{font-size:clamp(120px,12.6vw,200px)}
+  .bajada{font-size:1.15rem}
+  .portada__acciones{margin-top:12px;gap:18px}
+  .resenas{grid-template-columns:repeat(2,1fr);gap:20px}
+  .resena:nth-child(even){margin-top:34px}
+  .elementos{grid-template-columns:repeat(2,1fr)}
+  .cartas{grid-template-columns:1.2fr 1fr;gap:44px}
+  .cartas .comanda{max-width:none}
+  .pie__in{grid-template-columns:1.3fr 1fr 1fr 1fr;gap:40px}
+  .bajar{grid-template-columns:1fr 1fr;align-items:center}
+  .mundo{grid-template-columns:auto auto;grid-template-rows:auto;gap:6vw;text-align:left;justify-items:start;padding-top:var(--barra-h)}
+  .mundo__txt p{margin-left:0}
+  .mundo__disco{width:min(36vw,440px)}
+  .brasas i{--dist-up:-80svh}
+}
+
+/* menos movimiento: todo visible y quieto */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+  .js .linea__in{transform:none}
+  .js [data-pieza],.js .ticket-wrap,.js .barra{visibility:visible}
+  .js .disco__foto{clip-path:circle(72% at 50% 50%)}
+  .js .disco__base,.js .cinco i,.corona{display:none}
+  .js .sello,.js .disco__llama .llama__rell,.js .disco__llama .llama__int{opacity:1}
+  .alba,.alba__saltar,.brasas,[data-mueve]{display:none!important}
+  .js [data-reveal]{opacity:1;transform:none;clip-path:none}
+  .js .mundo--masa{clip-path:none}
+}
+.no-js .viaje,.no-js .viaje__pega{height:auto;position:relative}
+.no-js .mundo{position:relative}
+@media (prefers-reduced-motion:reduce){
+  .viaje,.viaje__pega{height:auto;position:relative}
+  .mundo{position:relative;min-height:84svh}
+}
+</style>
+</head>
+<body>
+
+<!-- Sprite: flama y sol para reutilizar -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <path id="rayo-l" d="M42 32C38 22 46 12 51 0C51 10 60 18 58 32Z"/>
+    <path id="rayo-c" d="M44 32C42 26 47 21 50 14C51 21 57 26 56 32Z"/>
+    <path id="cr-l" d="M43 16C41.5 9 47 5 50 0C53 5 58.5 9 57 16Z"/>
+    <path id="cr-c" d="M45 16C44 12 48 10 50 6C52 10 56 12 55 16Z"/>
+    <symbol id="corona" viewBox="0 0 100 100">
+      <g fill="#C21517"><use href="#cr-l"/><use href="#cr-l" transform="rotate(72 50 50)"/><use href="#cr-l" transform="rotate(144 50 50)"/><use href="#cr-l" transform="rotate(216 50 50)"/><use href="#cr-l" transform="rotate(288 50 50)"/></g>
+      <g fill="#F2A93B"><use href="#cr-c" transform="rotate(36 50 50)"/><use href="#cr-c" transform="rotate(108 50 50)"/><use href="#cr-c" transform="rotate(180 50 50)"/><use href="#cr-c" transform="rotate(252 50 50)"/><use href="#cr-c" transform="rotate(324 50 50)"/></g>
+    </symbol>
+    <symbol id="sol-llamas" viewBox="0 0 100 100">
+      <g fill="#C21517">
+        <use href="#rayo-l"/><use href="#rayo-l" transform="rotate(72 50 50)"/><use href="#rayo-l" transform="rotate(144 50 50)"/><use href="#rayo-l" transform="rotate(216 50 50)"/><use href="#rayo-l" transform="rotate(288 50 50)"/>
+      </g>
+      <g fill="#F2A93B">
+        <use href="#rayo-c" transform="rotate(36 50 50)"/><use href="#rayo-c" transform="rotate(108 50 50)"/><use href="#rayo-c" transform="rotate(180 50 50)"/><use href="#rayo-c" transform="rotate(252 50 50)"/><use href="#rayo-c" transform="rotate(324 50 50)"/>
+        <circle cx="50" cy="50" r="20"/>
+      </g>
+    </symbol>
+    <symbol id="llama" viewBox="0 0 100 130">
+      <path fill="#C21517" d="M58 128C30 126 8 108 10 82C11 66 20 58 16 40C14 30 18 20 26 12C26 24 32 30 40 32C36 20 40 8 54 0C50 14 58 24 66 32C72 38 72 48 70 56C78 52 82 44 80 34C92 50 96 70 92 88C88 112 76 130 58 128Z"/>
+      <path fill="#F2A93B" d="M56 120C42 120 32 108 34 94C35 86 40 80 40 70C47 78 52 80 54 72C62 82 72 88 72 100C72 112 66 120 56 120Z"/>
+    </symbol>
+    <symbol id="llama-mono" viewBox="0 0 100 130">
+      <path fill="currentColor" d="M58 128C30 126 8 108 10 82C11 66 20 58 16 40C14 30 18 20 26 12C26 24 32 30 40 32C36 20 40 8 54 0C50 14 58 24 66 32C72 38 72 48 70 56C78 52 82 44 80 34C92 50 96 70 92 88C88 112 76 130 58 128Z"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ===== INICIO Barra ===== -->
+<header class="barra">
+  <a href="#top" class="insignia" aria-label="Los 5 Soles, parrilla y pizzería: inicio">
+    <img src="../site/img/logo-provisional.webp" width="422" height="256" alt="Los 5 Soles Parrilla y Pizzería">
+  </a>
+  <a class="barra__link" href="#carta">Carta</a>
+</header>
+<!-- ===== FIN Barra ===== -->
+
+<!-- ===== INICIO Alba (la firma: la noche se recoge dentro del sol) ===== -->
+<div class="alba" aria-hidden="true" data-alba></div>
+<button class="alba__saltar" type="button" data-saltar hidden>Saltar</button>
+<!-- ===== FIN Alba ===== -->
+
+<main id="top">
+
+<!-- ===== INICIO Portada ===== -->
+<section class="portada" data-portada aria-label="Portada">
+  <div class="brasas" aria-hidden="true">
+    <i style="--x:6%;--s:3px;--d:9s;--w:0s;--dx:24px"></i><i style="--x:14%;--s:4px;--d:11s;--w:2.2s;--dx:-18px"></i>
+    <i style="--x:23%;--s:2px;--d:8s;--w:4.1s;--dx:30px"></i><i style="--x:31%;--s:3px;--d:10s;--w:1.1s;--dx:-26px"></i>
+    <i style="--x:40%;--s:4px;--d:12s;--w:5.4s;--dx:20px"></i><i style="--x:49%;--s:2px;--d:9s;--w:3.3s;--dx:-30px"></i>
+    <i style="--x:57%;--s:3px;--d:11s;--w:6.2s;--dx:26px"></i><i style="--x:66%;--s:4px;--d:8.5s;--w:0.7s;--dx:-22px"></i>
+    <i style="--x:74%;--s:2px;--d:10s;--w:2.9s;--dx:34px"></i><i style="--x:82%;--s:3px;--d:12s;--w:4.8s;--dx:-20px"></i>
+    <i style="--x:90%;--s:4px;--d:9.5s;--w:1.7s;--dx:18px"></i><i style="--x:96%;--s:2px;--d:11s;--w:6.9s;--dx:-24px"></i>
+  </div>
+  <svg class="camino" aria-hidden="true" focusable="false"><path class="cam-solido"/></svg>
+
+  <div class="portada__in">
+    <div class="portada__texto">
+      <p class="cintas" data-pieza><span class="cinta cinta--masa">Parrilla &amp; Pizzería</span><span class="ciudad">Montevideo</span></p>
+      <h1 class="titulo-grande"><span class="vh">Los 5 Soles, parrilla y pizzería en Montevideo. </span>
+        <span class="linea" aria-hidden="true"><span class="linea__in">Brasa</span></span>
+        <span class="linea linea--rojo" aria-hidden="true"><span class="linea__in">y masa</span></span>
+        <span class="linea" aria-hidden="true"><span class="linea__in">madre</span></span>
+      </h1>
+      <p class="bajada" data-pieza>Asado de tira, entraña y matambre a la pizza. Pizzas con masa madre y a la italiana.</p>
+    </div>
+
+    <div class="portada__visual">
+      <div class="disco" data-camino-desde>
+        <div class="disco__brillo" aria-hidden="true"></div>
+        <svg class="disco__llama" viewBox="0 0 100 130" aria-hidden="true" focusable="false">
+          <path class="llama__rell" d="M58 128C30 126 8 108 10 82C11 66 20 58 16 40C14 30 18 20 26 12C26 24 32 30 40 32C36 20 40 8 54 0C50 14 58 24 66 32C72 38 72 48 70 56C78 52 82 44 80 34C92 50 96 70 92 88C88 112 76 130 58 128Z"/>
+          <path class="llama__int" d="M56 120C42 120 32 108 34 94C35 86 40 80 40 70C47 78 52 80 54 72C62 82 72 88 72 100C72 112 66 120 56 120Z"/>
+          <path class="llama__trazo" d="M58 128C30 126 8 108 10 82C11 66 20 58 16 40C14 30 18 20 26 12C26 24 32 30 40 32C36 20 40 8 54 0C50 14 58 24 66 32C72 38 72 48 70 56C78 52 82 44 80 34C92 50 96 70 92 88C88 112 76 130 58 128Z"/>
+        </svg>
+        <div class="disco__base" aria-hidden="true"></div>
+        <div class="disco__foto"><img src="../site/img/asado-brasero.webp" width="378" height="492" alt="Chorizos, morcilla y achuras sobre el brasero de la parrilla" fetchpriority="high"></div>
+        <div class="sello" aria-hidden="true">
+          <svg viewBox="0 0 120 120" focusable="false">
+            <defs><path id="circulo" d="M60,60 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs>
+            <text><textPath href="#circulo" textLength="323" lengthAdjust="spacing">Parrilla &amp; Pizzería • Los 5 Soles • Palmas y Ombúes 5899 • Montevideo • </textPath></text>
+          </svg>
+        </div>
+        <div class="cinco" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+
+      <div class="ticket-wrap ticket-wrap--a" data-px="-56">
+        <figure class="ticket ticket--a">
+          <img src="../site/img/milanesa-napolitana-640.webp" width="640" height="291" alt="Milanesa napolitana para dos con huevos fritos y papas fritas" loading="eager">
+          <figcaption>Milanesa napolitana</figcaption>
+        </figure>
+      </div>
+      <div class="ticket-wrap ticket-wrap--b" data-px="80">
+        <figure class="ticket ticket--b">
+          <img src="../site/img/pulpon-jugoso.webp" width="378" height="492" alt="Pulpón jugoso a punto, cortado en el plato">
+          <figcaption>Pulpón</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="portada__acciones">
+      <div class="acciones" data-pieza>
+        <a class="btn" href="https://wa.me/59826050429?text=Hola%2C%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener" data-camino-hasta>
+          <svg viewBox="0 0 100 130" aria-hidden="true" focusable="false"><use href="#llama-mono"/></svg>
+          Pedí por WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ===== FIN Portada ===== -->
+
+<!-- ===== INICIO Controles de la muestra ===== -->
+<section class="seccion claro" style="padding-block:28px">
+  <div class="seccion__in">
+    <p style="display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px">
+      <button type="button" class="btn btn--suave" data-ver-de-nuevo style="color:var(--carbon)"><span>Ver de nuevo</span></button>
+      <span data-aviso-rm hidden style="font-size:.9rem;color:var(--muted-light)">Tenés activado “Reducir movimiento”: acá ves una versión sin desplazamientos. Apagalo para ver la animación completa.</span>
+    </p>
+  </div>
+</section>
+<!-- ===== FIN Controles ===== -->
+
+<!-- ===== INICIO Reseñas ===== -->
+<section class="seccion madera" id="resenas">
+  <div class="seccion__in">
+    <p class="ceja" data-reveal style="color:var(--sol-claro)">Lo que dicen</p>
+    <h2 class="h2" data-split>Lo cuentan quienes ya comieron</h2>
+    <div class="nota-google" data-reveal>
+      <span class="nota" aria-hidden="true">4,6</span>
+      <div class="nota-google__txt">
+        <span class="estrellas" role="img" aria-label="4,6 de 5 estrellas">★★★★★</span>
+        <small>321 reseñas en Google Maps</small>
+      </div>
+    </div>
+    <div class="resenas">
+      <figure class="resena" data-reveal="izq">
+        <span class="estrellas" role="img" aria-label="5 estrellas">★★★★★</span>
+        <blockquote>“Si buscan una parrilla de barrio de verdad, tienen que probar esta. El asado es tremendo, se nota que manejan muy bien los puntos de la carne y la calidad es excelente.”</blockquote>
+        <figcaption><cite>Mathias Gili</cite><span>Reseña de Google</span></figcaption>
+      </figure>
+      <figure class="resena" data-reveal="der">
+        <span class="estrellas" role="img" aria-label="5 estrellas">★★★★★</span>
+        <blockquote>“Excelente servicio, precios muy buenos y buena calidad. Abundantes porciones que nos dejaron satisfechos. Nos sentimos como en casa.”</blockquote>
+        <figcaption><cite>Stephanie</cite><span>Reseña de Google</span></figcaption>
+      </figure>
+      <figure class="resena" data-reveal="izq">
+        <span class="estrellas" role="img" aria-label="5 estrellas">★★★★★</span>
+        <blockquote>“El lugar para comer asado al peso. Mi viejo lo re disfrutó y se hizo amigo del asador! La mesera que nos tocó era encantadora y la comida salió rapidísimo.”</blockquote>
+        <figcaption><cite>Emilia Guidobono</cite><span>Reseña de Google</span></figcaption>
+      </figure>
+      <figure class="resena" data-reveal="der">
+        <span class="estrellas" role="img" aria-label="5 estrellas">★★★★★</span>
+        <blockquote>“Más que ir a comer es un casi un encuentro familiar… asado a la leña con un sabor inmejorable.”</blockquote>
+        <figcaption><cite>Marcelo Huarriz</cite><span>Reseña de Google</span></figcaption>
+      </figure>
+    </div>
+    <p class="nota-pie" data-reveal>Textos copiados de Google Maps. <span class="pendiente">[CONFIRMAR PERMISO Y FECHA DE LA NOTA]</span></p>
+  </div>
+</section>
+<!-- ===== FIN Reseñas ===== -->
+
+<!-- ===== INICIO Qué hacemos ===== -->
+<section class="seccion dark" id="que-hacemos">
+  <div class="seccion__in">
+    <p class="ceja" data-reveal>Qué hacemos</p>
+    <div class="espec" aria-label="Parrilla y pizzería"><span data-reveal="izq">Parrilla</span><span data-reveal="der">Pizzería</span></div>
+    <p class="parrafo" data-reveal>Asado de tira, costillas de cordero, entraña y matambre a la pizza. Pizzas con masa madre o a la italiana, milanesas y postres para cerrar.</p>
+  </div>
+</section>
+<!-- ===== FIN Qué hacemos ===== -->
+
+<!-- ===== INICIO Datos útiles ===== -->
+<section class="seccion claro" id="datos">
+  <div class="seccion__in">
+    <p class="ceja" data-reveal>Datos útiles</p>
+    <h2 class="h2" data-split>Todo para venir</h2>
+    <div class="elementos">
+      <article class="pieza" data-reveal="izq">
+        <div class="pieza__dib"><svg class="dib-llama" viewBox="0 0 100 130" aria-hidden="true" focusable="false"><use href="#llama"/></svg></div>
+        <h3>Dónde estamos</h3><p>Palmas y Ombúes 5899, 11400 Montevideo.</p>
+        <a class="enlace" href="https://www.google.com/maps/search/?api=1&query=Palmas%20y%20Omb%C3%BAes%205899%20Montevideo" target="_blank" rel="noopener">Cómo llegar</a>
+      </article>
+      <article class="pieza" data-reveal="der">
+        <div class="pieza__dib"><svg class="dib-sol" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use href="#sol-llamas"/></svg></div>
+        <h3>Cómo comer</h3><p>En el local, retirando en la puerta o con delivery.</p>
+      </article>
+      <article class="pieza" data-reveal="izq">
+        <div class="pieza__dib dib-cinta"><span class="cinta cinta--masa" style="rotate:-8deg">12 a 00 h</span></div>
+        <h3>Horario</h3><p>Abre a las 12 del mediodía y cierra a medianoche. <span class="pendiente">[CONFIRMAR DÍAS]</span></p>
+      </article>
+      <article class="pieza" data-reveal="der">
+        <div class="pieza__dib"><div class="dib-brasas" aria-hidden="true"><i style="--x:12%;--s:4px"></i><i style="--x:28%;--s:3px"></i><i style="--x:44%;--s:5px"></i><i style="--x:58%;--s:3px"></i><i style="--x:72%;--s:4px"></i><i style="--x:86%;--s:3px"></i></div></div>
+        <h3>Trayectoria</h3><p><span class="pendiente">[X]</span> años cocinando a la parrilla. <span class="pendiente">[CONFIRMAR AÑO DE APERTURA]</span></p>
+      </article>
+    </div>
+  </div>
+</section>
+<!-- ===== FIN Datos útiles ===== -->
+
+<!-- ===== INICIO Al bajar ===== -->
+<section class="seccion dark" id="bajar">
+  <div class="seccion__in">
+    <p class="ceja" data-reveal>Para compartir</p>
+    <h2 class="h2" data-split>Porciones abundantes</h2>
+    <div class="bajar">
+      <div>
+        <p class="lede" data-reveal>Papas rústicas con provolone gratinado, pulpón de vacío, milanesas napolitanas y pizzas para la mesa.</p>
+        <div class="lista-etiquetas">
+          <span class="cinta cinta--masa" data-reveal="izq">Parrilla</span>
+          <span class="cinta cinta--brasa" data-reveal="zoom">Pizzas</span>
+          <span class="cinta cinta--masa" data-reveal="der">Milanesas</span>
+        </div>
+      </div>
+      <div class="abre-wrap">
+        <div class="abre" data-abre><img src="../site/img/papas-provolone-1100.webp" width="1100" height="484" alt="Papas rústicas y provolone gratinado en cazuelita" loading="lazy"></div>
+        <figure class="ticket ticket--b abre__ticket" data-px-scroll>
+          <img src="../site/img/pulpon-vacio.webp" width="378" height="492" alt="Pulpón de vacío jugoso" loading="lazy" style="aspect-ratio:.8">
+          <figcaption>Pulpón de vacío</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ===== FIN Al bajar ===== -->
+
+<!-- ===== INICIO Viaje: de la parrilla a la pizzería ===== -->
+<section class="viaje" data-viaje aria-label="Demostración: de la parrilla a la pizzería">
+  <div class="viaje__pega">
+    <div class="mundo mundo--brasa">
+      <div class="mundo__disco" data-v-disco>
+        <svg class="corona" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use href="#corona"/></svg>
+        <div class="mundo__foto"><img src="../site/img/asado-tira.webp" width="378" height="492" alt="Tira de asado sobre el plato de hierro" loading="lazy"></div>
+      </div>
+      <div class="mundo__txt"><h3>Parrilla</h3><p>Asado de tira, costillas, entraña.</p></div>
+    </div>
+    <div class="mundo mundo--masa">
+      <div class="mundo__disco">
+        <svg class="corona" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use href="#corona"/></svg>
+        <div class="mundo__foto"><img src="../site/img/pizza-flyer.webp" width="600" height="540" alt="Pizza con pepperoni y queso derretido" loading="lazy"></div>
+      </div>
+      <div class="mundo__txt"><h3>Pizzería</h3><p>Masa madre y pizzas a la italiana.</p></div>
+    </div>
+  </div>
+</section>
+<!-- ===== FIN Viaje ===== -->
+
+<!-- ===== INICIO Carta ===== -->
+<section class="seccion claro" id="carta" style="padding-top:clamp(56px,8vw,96px)">
+  <div class="seccion__in">
+    <p class="ceja" data-reveal>La carta</p>
+    <h2 class="h2" data-split>Cortes a la parrilla</h2>
+    <div class="demo-boton" data-reveal>
+      <a class="btn" href="https://wa.me/59826050429?text=Hola%2C%20vi%20la%20carta%20en%20la%20web%20y%20quiero%20pedir." target="_blank" rel="noopener"><svg viewBox="0 0 100 130" aria-hidden="true" focusable="false"><use href="#llama-mono"/></svg>Pedí por WhatsApp</a>
+      <small>Se abre WhatsApp con tu pedido ya escrito.</small>
+    </div>
+    <div class="cartas">
+      <article class="comanda" data-reveal="imprime">
+        <header><h3>Parrilla</h3><span class="cinta cinta--carbon" style="font-size:.78rem">Carta</span></header>
+        <h4>Cortes</h4>
+        <ul>
+          <li data-linea>Asado de tira<b>$X</b></li>
+          <li data-linea>Costillas de cordero<b>$X</b></li>
+          <li data-linea>Entraña<b>$X</b></li>
+          <li data-linea>Matambre a la pizza<b>$X</b></li>
+          <li data-linea>Pulpón de vacío<b>$X</b></li>
+          <li data-linea>Vacío<b>$X</b></li>
+          <li data-linea>Ojo de bife<b>$X</b></li>
+          <li data-linea>Bife de chorizo<b>$X</b></li>
+          <li data-linea>Pamplona<b>$X</b></li>
+        </ul>
+        <h4>Chorizos y achuras</h4>
+        <ul>
+          <li data-linea>Chorizo<b>$X</b></li>
+          <li data-linea>Morcilla<b>$X</b></li>
+          <li data-linea>Riñón<b>$X</b></li>
+          <li data-linea>Molleja<b>$X</b></li>
+          <li data-linea>Chinchulines<b>$X</b></li>
+        </ul>
+        <footer><span class="pendiente">[CONFIRMAR CORTES Y PRECIOS]</span> Los cortes son de ejemplo hasta tener la carta completa.</footer>
+      </article>
+      <article class="comanda" data-reveal="imprime">
+        <header><h3>Pizzas</h3><span class="cinta cinta--carbon" style="font-size:.78rem">Carta</span></header>
+        <h4>Con masa madre</h4>
+        <ul>
+          <li data-linea>Clásica<b>$X</b></li>
+          <li data-linea>Pepperoni<b>$X</b></li>
+        </ul>
+        <h4>A la italiana</h4>
+        <ul>
+          <li data-linea>Clásica<b>$X</b></li>
+          <li data-linea>Margarita<b>$X</b></li>
+          <li data-linea>Cuatro quesos<b>$X</b></li>
+          <li data-linea>Figazza<b>$X</b></li>
+          <li data-linea>Pizza por porción<b>$X</b></li>
+        </ul>
+        <footer><span class="pendiente">[CONFIRMAR SABORES Y PRECIOS]</span></footer>
+      </article>
+    </div>
+  </div>
+</section>
+<!-- ===== FIN Carta ===== -->
+
+</main>
+<!-- ===== INICIO Pie ===== -->
+<footer class="pie">
+  <div class="pie__in">
+    <div class="pie__marca">
+      <a class="insignia" href="#top" aria-label="Los 5 Soles: volver al inicio"><img src="../site/img/logo-provisional.webp" width="422" height="256" alt="Los 5 Soles Parrilla y Pizzería"></a>
+      <p class="pie__nom">Los 5 Soles<span>Parrilla &amp; Pizzería</span></p>
+      <a class="btn" href="https://wa.me/59826050429?text=Hola%2C%20tengo%20una%20consulta." target="_blank" rel="noopener"><svg viewBox="0 0 100 130" aria-hidden="true" focusable="false"><use href="#llama-mono"/></svg>Pedí por WhatsApp</a>
+    </div>
+    <div>
+      <h3>Dónde</h3>
+      <p>Palmas y Ombúes 5899<br>11400 Montevideo</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Palmas%20y%20Omb%C3%BAes%205899%20Montevideo" target="_blank" rel="noopener">Cómo llegar</a>
+    </div>
+    <div>
+      <h3>Contacto</h3>
+      <p>Teléfono</p>
+      <a href="tel:+59826050429">2605 0429</a>
+    </div>
+    <div>
+      <h3>Horario</h3>
+      <p>12:00 a 00:00</p>
+      <p><span class="pendiente">[CONFIRMAR DÍAS]</span></p>
+    </div>
+  </div>
+  <div class="pie__base">
+    <span>© Los 5 Soles · Parrilla &amp; Pizzería</span>
+    <span>Sitio creado por <b>Santiago Bordad</b></span>
+  </div>
+</footer>
+<!-- ===== FIN Pie ===== -->
+
+<script src="../site/vendor/gsap.min.js" defer></script>
+<script src="../site/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../site/vendor/SplitText.min.js" defer></script>
+<script src="../site/vendor/lenis.min.js" defer></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+(() => {
+'use strict';
+/* 1. Ayudantes, banderas y tokens de movimiento */
+const d = document, html = d.documentElement;
+const $ = (s, c = d) => c.querySelector(s);
+const $$ = (s, c = d) => [...c.querySelectorAll(s)];
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const FINE = matchMedia('(hover: hover) and (pointer: fine)').matches;
+const safe = (fn) => { try { fn(); } catch (e) { console.warn('[muestra]', e); } };
+const hasGSAP = typeof window.gsap !== 'undefined' && typeof window.ScrollTrigger !== 'undefined';
+const M = { ease: 'power4.out', easeIO: 'power3.inOut', pop: 'back.out(1.4)', dur: 0.9, stagger: 0.07, dist: 36, lerp: 0.09 };
+
+const repetir = $('[data-ver-de-nuevo]');
+const avisoRM = $('[data-aviso-rm]');
+
+/* Lo que sirve siempre: las demos con botón (solo si no pidió menos movimiento) */
+safe(() => {
+  if (RM) return;
+  $$('[data-mueve]').forEach((b) => b.addEventListener('click', () => {
+    const card = b.closest('.pieza');
+    card.classList.remove('mueve'); void card.offsetWidth; card.classList.add('mueve');
+    clearTimeout(card._t); card._t = setTimeout(() => card.classList.remove('mueve'), 3400);
+  }));
+});
+
+if (!hasGSAP) { html.classList.remove('js'); if (repetir) repetir.hidden = true; return; }
+gsap.registerPlugin(ScrollTrigger);
+if (window.SplitText) gsap.registerPlugin(SplitText);
+ScrollTrigger.config({ ignoreMobileResize: true });
+
+/* Menos movimiento: nada corre solo, "Ver de nuevo" solo hace fundidos */
+if (RM) {
+  if (avisoRM) avisoRM.hidden = false;
+  if (repetir) repetir.addEventListener('click', () => {
+    gsap.fromTo('[data-portada] [data-pieza], [data-portada] .disco, [data-portada] .ticket-wrap', { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.5, stagger: 0.12, ease: 'none' });
+  });
+  return;
+}
+
+/* 2. Lenis conectado a ScrollTrigger */
+let lenis = null;
+if (window.Lenis) {
+  lenis = new Lenis({ lerp: M.lerp, smoothWheel: true });
+  lenis.on('scroll', ScrollTrigger.update);
+  gsap.ticker.add((t) => lenis.raf(t * 1000));
+  gsap.ticker.lagSmoothing(0);
+}
+d.addEventListener('click', (e) => {
+  const a = e.target.closest('a[href^="#"]');
+  if (!a) return;
+  const el = a.getAttribute('href').length > 1 && d.getElementById(a.getAttribute('href').slice(1));
+  if (!el) return;
+  e.preventDefault();
+  if (lenis) lenis.scrollTo(el, { offset: -10, duration: 1.4 }); else el.scrollIntoView({ behavior: 'smooth' });
+});
+
+/* 3. Brasas: solo corren si la portada se ve */
+safe(() => {
+  const p = $('[data-portada]');
+  new IntersectionObserver(([en]) => p.classList.toggle('fuera', !en.isIntersecting)).observe(p);
+});
+
+/* 4. Camino de brasas hasta el botón */
+const trazarCamino = () => {
+  const svg = $('.camino'); const desde = $('[data-camino-desde]'); const hasta = $('[data-camino-hasta]');
+  if (!svg || !desde || !hasta) return null;
+  const h = svg.getBoundingClientRect(); const a = desde.getBoundingClientRect(); const b = hasta.getBoundingClientRect();
+  const path = $('path', svg);
+  svg.setAttribute('viewBox', `0 0 ${h.width} ${h.height}`);
+  if (innerWidth >= 900) {                       // escritorio: del costado del sol al borde derecho del botón
+    const x1 = a.left - h.left + a.width * 0.04, y1 = a.top - h.top + a.height * 0.66;
+    const x2 = b.right - h.left + 8, y2 = b.top - h.top + b.height / 2;
+    const xm = (x1 + x2) / 2;
+    path.setAttribute('d', `M${x1},${y1} C${xm},${y1} ${xm},${y2} ${x2},${y2}`);
+  } else {                                        // celular: de abajo del sol al borde de arriba del botón
+    const x1 = a.left - h.left + a.width * 0.30, y1 = a.bottom - h.top - a.height * 0.02;
+    const x2 = b.left - h.left + b.width * 0.5, y2 = b.top - h.top - 4;
+    const ym = (y1 + y2) / 2;
+    path.setAttribute('d', `M${x1},${y1} C${x1},${ym} ${x2},${ym} ${x2},${y2}`);
+  }
+  return path;
+};
+safe(trazarCamino);
+let anchoCam = innerWidth, rCam;
+addEventListener('resize', () => {
+  if (innerWidth === anchoCam) return;
+  anchoCam = innerWidth; clearTimeout(rCam);
+  rCam = setTimeout(() => safe(() => { const p = trazarCamino(); if (p) gsap.set(p, { strokeDasharray: 'none', strokeDashoffset: 0 }); }), 200);
+});
+
+/* 5. La firma: la noche se recoge dentro del sol (la misma función que usará el sitio) */
+let tlFirma = null;
+function firmaPortada() {
+  const R = $('[data-portada]'); const alba = $('[data-alba]'); const saltar = $('[data-saltar]');
+  const disco = $('.disco', R); const dots = $$('.cinco i', disco); const base = $('.disco__base', disco);
+  const foto = $('.disco__foto', disco); const fotoImg = $('img', foto); const sello = $('.sello', disco);
+  const llama = $('.disco__llama', disco); const trazo = $('.llama__trazo', llama);
+  const rell = $$('.llama__rell, .llama__int', llama);
+  const lineas = $$('.linea__in', R); const piezas = $$('[data-pieza]', R);
+  const tickets = $$('.ticket-wrap .ticket', R); const barra = $('.barra');
+  const camino = trazarCamino();
+
+  const r = disco.getBoundingClientRect();
+  const cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+  const radio = Math.hypot(innerWidth, innerHeight) + 40;
+  const ring = r.width * 0.62;
+  const px = (i) => Math.cos((-90 + i * 72) * Math.PI / 180) * ring;
+  const py = (i) => Math.sin((-90 + i * 72) * Math.PI / 180) * ring;
+  const Lt = trazo.getTotalLength();
+  const Lc = camino ? camino.getTotalLength() : 0;
+  const wraps = $$('.ticket-wrap', R);
+  gsap.set(lineas, { yPercent: 130, y: 0 });   // GSAP toma el control del estado que puso el CSS
+
+  const tl = gsap.timeline({
+    defaults: { ease: M.ease },
+    onStart: () => { html.classList.add('entrando'); if (lenis) lenis.stop(); if (saltar) saltar.hidden = false; },
+    onComplete: () => { html.classList.remove('entrando'); if (lenis) lenis.start(); if (saltar) saltar.hidden = true; if (camino) gsap.set(camino, { strokeDasharray: 'none' }); ScrollTrigger.refresh(); },
+  });
+  tl.set(alba, { display: 'block', clipPath: `circle(${radio}px at ${cx}px ${cy}px)` }, 0)
+    /* 0 a 1.3 s: cinco brasas se encienden y se funden en un sol */
+    .fromTo(dots, { scale: 0 }, { scale: 1, duration: 0.45, stagger: 0.11, ease: M.pop }, 0.1)
+    .fromTo(dots, { x: px, y: py }, { x: 0, y: 0, duration: 0.55, ease: 'power3.in', stagger: 0.03, immediateRender: false }, 0.9)
+    .fromTo(dots, { opacity: 1 }, { opacity: 0, duration: 0.18, ease: 'none', immediateRender: false }, 1.34)
+    .fromTo(base, { scale: 0 }, { scale: 1, duration: 0.7 }, 1.05)
+    /* la llama del logo se dibuja detrás del sol */
+    .fromTo(trazo, { strokeDasharray: Lt, strokeDashoffset: Lt }, { strokeDashoffset: 0, duration: 1.1, ease: 'power2.inOut' }, 1.0)
+    .fromTo(rell, { opacity: 0 }, { opacity: 1, duration: 0.5, ease: 'none' }, 1.75)
+    /* el sol se vuelve plato y la noche se recoge adentro */
+    .fromTo(foto, { clipPath: 'circle(0% at 50% 50%)' }, { clipPath: 'circle(72% at 50% 50%)', duration: 0.9, ease: M.easeIO }, 1.5)
+    .fromTo(fotoImg, { scale: 1.4 }, { scale: 1, duration: 1.5 }, 1.5)
+    .fromTo(sello, { opacity: 0, scale: 0.88 }, { opacity: 1, scale: 1, duration: 0.8 }, 1.95)
+    .to(alba, { clipPath: `circle(0px at ${cx}px ${cy}px)`, duration: 1.0, ease: M.easeIO }, 1.55)
+    .set(alba, { display: 'none' }, 2.6)
+    /* la portada entra encimada: titular por líneas, cinta, fotos, botón */
+    .fromTo(lineas, { yPercent: 130 }, { yPercent: 0, duration: M.dur * 1.2, stagger: 0.09 }, 1.8)
+    .fromTo(piezas, { autoAlpha: 0, y: M.dist * 0.7 }, { autoAlpha: 1, y: 0, duration: M.dur, stagger: M.stagger }, 2.0)
+    .fromTo(wraps, { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.5, stagger: 0.14, ease: 'none' }, 2.1)
+    .fromTo(tickets, { scale: 0.75, y: 40 }, { scale: 1, y: 0, duration: M.dur * 1.1, stagger: 0.14, ease: M.pop }, 2.1)
+    .fromTo(barra, { autoAlpha: 0, y: -16 }, { autoAlpha: 1, y: 0, duration: M.dur }, 2.2);
+  /* última pieza: el camino de brasas llega hasta el botón */
+  if (camino) tl.fromTo(camino, { strokeDasharray: Lc, strokeDashoffset: Lc }, { strokeDashoffset: 0, duration: M.dur * 1.4, ease: 'power2.inOut' }, 2.35);
+
+  const saltarAhora = () => gsap.to(tl, { progress: 1, duration: 0.45, ease: 'power2.out' });
+  alba.onclick = saltarAhora; if (saltar) saltar.onclick = saltarAhora;
+  gsap.delayedCall(7, () => { if (tl.progress() < 1) tl.progress(1); });   // tope de tiempo
+  html.classList.add('listo');
+  return tl;
+}
+
+Promise.race([d.fonts ? d.fonts.ready : Promise.resolve(), new Promise((r) => setTimeout(r, 1200))]).then(() => {
+  if (!location.hash) { if (lenis) lenis.scrollTo(0, { immediate: true, force: true }); scrollTo(0, 0); }
+  safe(() => { tlFirma = firmaPortada(); });
+  safe(efectosDeScroll);
+  ScrollTrigger.refresh();
+});
+if (repetir) repetir.addEventListener('click', () => {
+  if (!tlFirma) return;
+  if (lenis) lenis.scrollTo(0, { immediate: true }); else scrollTo(0, 0);
+  tlFirma.restart();
+});
+
+/* 6. Efectos que siguen al scroll */
+function efectosDeScroll() {
+  const celular = innerWidth < 900;
+
+  /* Portada: las fotos de adelante se mueven a distinta velocidad que el sol */
+  safe(() => {
+    const tl = gsap.timeline({ scrollTrigger: { trigger: '[data-portada]', start: 'top top', end: 'bottom top', scrub: true } });
+    $$('[data-portada] [data-px]').forEach((el) => tl.to(el, { y: +el.dataset.px * (celular ? 0.6 : 1), ease: 'none' }, 0));
+    tl.to('.disco', { y: celular ? -26 : -50, ease: 'none' }, 0)
+      .to('.titulo-grande', { y: celular ? -30 : -70, ease: 'none' }, 0)
+      .to('.portada__acciones', { y: celular ? -40 : -30, ease: 'none' }, 0);
+  });
+
+  /* Títulos: suben desde una ranura, por líneas */
+  safe(() => {
+    if (!window.SplitText) return;
+    $$('[data-split]').forEach((el) => {
+      SplitText.create(el, {
+        type: 'lines', mask: 'lines', linesClass: 'linea', autoSplit: true,
+        onSplit: (self) => gsap.from(self.lines, { yPercent: 130, duration: M.dur * 1.1, stagger: M.stagger * 1.2, ease: M.ease,
+          scrollTrigger: { trigger: el, start: 'top 88%', once: true } }),
+      });
+    });
+  });
+
+  /* Revelados desde distintas direcciones */
+  safe(() => {
+    ScrollTrigger.batch('[data-reveal]:not([data-reveal="imprime"])', {
+      start: 'top 90%', once: true,
+      onEnter: (els) => gsap.to(els, { opacity: 1, x: 0, y: 0, scale: 1, duration: M.dur, ease: M.ease, stagger: M.stagger, overwrite: 'auto' }),
+    });
+  });
+
+  /* Foto que se abre + parallax interno + ticket que va más rápido */
+  safe(() => {
+    gsap.fromTo('.abre', { clipPath: 'inset(14% 10% 14% 10% round 26px)' }, { clipPath: 'inset(0% 0% 0% 0% round 28px)', ease: 'none',
+      scrollTrigger: { trigger: '.abre', start: 'top 92%', end: 'top 30%', scrub: true } });
+    gsap.fromTo('.abre img', { yPercent: -7, scale: 1.08 }, { yPercent: 7, scale: 1, ease: 'none',
+      scrollTrigger: { trigger: '.abre', start: 'top bottom', end: 'bottom top', scrub: true } });
+    gsap.fromTo('.abre__ticket', { y: 60 }, { y: -50, ease: 'none',
+      scrollTrigger: { trigger: '.abre', start: 'top bottom', end: 'bottom top', scrub: true } });
+  });
+
+  /* De la parrilla a la pizzería: el sol abre el paso (sticky corto, sin pin) */
+  safe(() => {
+    const v = $('[data-viaje]'); if (!v) return;
+    const pega = $('.viaje__pega', v); const disco = $('[data-v-disco]', v);
+    const centro = () => {
+      const p = pega.getBoundingClientRect(), r = disco.getBoundingClientRect();
+      return { x: r.left - p.left + r.width / 2, y: r.top - p.top + r.height / 2, R: Math.hypot(p.width, p.height) + 20 };
+    };
+    gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: v, start: 'top top', end: 'bottom bottom', scrub: 0.6, invalidateOnRefresh: true } })
+      .fromTo('.mundo--brasa .mundo__foto img', { scale: 1 }, { scale: 1.14, duration: 0.35 }, 0)
+      .fromTo('.corona', { opacity: 0, scale: 0.55, rotate: 0 }, { opacity: 1, scale: 1.04, rotate: 70, duration: 0.3 }, 0.1)
+      .fromTo('.mundo--brasa .mundo__txt', { y: 0, opacity: 1 }, { y: -50, opacity: 0, duration: 0.22 }, 0.3)
+      .fromTo('.mundo--masa', { clipPath: () => { const c = centro(); return `circle(0px at ${c.x}px ${c.y}px)`; } },
+                              { clipPath: () => { const c = centro(); return `circle(${c.R}px at ${c.x}px ${c.y}px)`; }, duration: 0.5 }, 0.32)
+      .fromTo('.mundo--masa .mundo__txt', { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.22 }, 0.62)
+      .to('.corona', { scale: 1.5, rotate: 150, opacity: 0, duration: 0.25 }, 0.62)
+      .to({}, { duration: 0.15 }, 0.85);
+  });
+
+  /* La comanda se imprime y sus líneas aparecen una por una */
+  safe(() => {
+    $$('.comanda').forEach((c) => {
+      gsap.timeline({ scrollTrigger: { trigger: c, start: 'top 85%', once: true } })
+        .to(c, { clipPath: 'inset(0 0 0% 0)', duration: 1.1, ease: 'power2.inOut' })
+        .from($$('[data-linea]', c), { opacity: 0, x: -18, duration: 0.45, stagger: 0.05, ease: M.ease }, 0.4);
+    });
+  });
+}
+
+addEventListener('load', () => ScrollTrigger.refresh());
+})();
+});
+</script>
+</body>
+</html>
