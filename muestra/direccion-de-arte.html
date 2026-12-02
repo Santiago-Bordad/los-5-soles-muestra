@@ -84,11 +84,11 @@ html.lenis,html.lenis body{height:auto}
 .portada{--D:min(58vw,282px);position:relative;min-height:100svh;padding:calc(var(--barra-h) + 10px) var(--gutter) 28px;background:var(--grano),var(--listones),var(--carbon);color:var(--masa)}
 .portada__in{position:relative;max-width:var(--maxw);margin:0 auto;display:grid;gap:8px;grid-template-areas:"texto" "visual" "acciones"}
 .portada__texto{grid-area:texto}
-.portada__visual{grid-area:visual;position:relative;display:grid;place-items:center;height:calc(var(--D)*1.3);margin-top:12px}
+.portada__visual{grid-area:visual;position:relative;display:grid;place-items:center;height:calc(var(--D)*1.24);margin-top:40px}
 .portada__acciones{grid-area:acciones;display:grid;gap:14px;justify-items:start;margin-top:2px}
 .cintas{display:flex;align-items:center;gap:12px;margin-bottom:10px;flex-wrap:wrap}
 .ciudad{font:700 .85rem/1 var(--font-body);letter-spacing:.14em;text-transform:uppercase;color:var(--muted-dark)}
-.titulo-grande{font-family:var(--font-display);font-weight:900;font-size:clamp(84px,23.5vw,136px);line-height:.86;text-transform:uppercase;letter-spacing:-.005em}
+.titulo-grande{font-family:var(--font-display);font-weight:900;font-size:clamp(104px,30vw,190px);line-height:.86;text-transform:uppercase;letter-spacing:-.005em}
 .portada__texto .bajada{margin-top:14px}
 .linea{display:block;overflow:hidden;padding:.15em .12em .15em 0;margin:-.15em -.12em -.15em 0}
 .linea__in{display:block}
@@ -139,6 +139,7 @@ html.lenis,html.lenis body{height:auto}
 .ticket img{width:100%;aspect-ratio:var(--ar,1.5);object-fit:cover;border-radius:2px}
 .ticket figcaption{padding:6px 3px 7px;font:800 .72rem/1.1 var(--font-display);letter-spacing:.1em;text-transform:uppercase}
 .ticket--a{rotate:-5deg;--ar:1.9}
+@media (max-width:899px){.ticket--a img{height:calc(var(--D)*.95)}.ticket--b img{height:calc(var(--D)*.8)}}
 .ticket--b{rotate:6deg;--ar:.8}
 
 /* camino de brasas hasta el botón */
@@ -293,7 +294,7 @@ html.lenis,html.lenis body{height:auto}
   .portada__visual{height:auto;margin:0;aspect-ratio:1/1.02}
   .ticket-wrap--a{left:-2%;bottom:6%;width:calc(var(--D)*.46)}
   .ticket-wrap--b{right:-1%;top:3%;width:calc(var(--D)*.25)}
-  .titulo-grande{font-size:clamp(120px,12.6vw,200px)}
+  .titulo-grande{font-size:clamp(150px,16vw,260px)}
   .bajada{font-size:1.15rem}
   .portada__acciones{margin-top:12px;gap:18px}
   .resenas{grid-template-columns:repeat(2,1fr);gap:20px}
@@ -393,9 +394,8 @@ html.lenis,html.lenis body{height:auto}
     <div class="portada__texto">
       <p class="cintas" data-pieza><span class="cinta cinta--masa">Parrilla &amp; Pizzería</span><span class="ciudad">Montevideo</span></p>
       <h1 class="titulo-grande"><span class="vh">Los 5 Soles, parrilla y pizzería en Montevideo. </span>
-        <span class="linea" aria-hidden="true"><span class="linea__in">Brasa</span></span>
-        <span class="linea linea--rojo" aria-hidden="true"><span class="linea__in">y masa</span></span>
-        <span class="linea" aria-hidden="true"><span class="linea__in">madre</span></span>
+        <span class="linea" aria-hidden="true"><span class="linea__in">Los 5</span></span>
+        <span class="linea linea--rojo" aria-hidden="true"><span class="linea__in">Soles</span></span>
       </h1>
       <p class="bajada" data-pieza>Asado de tira, entraña y matambre a la pizza. Pizzas con masa madre y a la italiana.</p>
     </div>
